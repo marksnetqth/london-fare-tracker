@@ -20,3 +20,4 @@ run_date,run_time_utc,searches_ok,searches_not_yet_available,searches_failed,iti
 2026-12-04,2026-12-04T19:30:00Z,18,0,0,59,
 2026-12-05,2026-12-05T18:59:51Z,18,0,0,54,
 2026-12-06,2026-12-06T18:57:14Z,18,0,0,56,booking lookup (premium_economy): unable_to_complete_request: Unable to complete request.
+2026-12-07,2026-12-08T00:08:03Z,18,0,0,56,booking lookup (premium_economy): itinerary_not_found: No itinerary matched these flights.
